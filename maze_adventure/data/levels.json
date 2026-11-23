@@ -1,0 +1,952 @@
+[
+  {
+    "level": 1,
+    "map": 1,
+    "stage": 1,
+    "map_name": "Mosswood Ruins",
+    "wall_tint": [
+      184,
+      230,
+      180
+    ],
+    "size": 11,
+    "enemies": 2,
+    "treasures": 3,
+    "keys": 0,
+    "detection_radius": 3,
+    "enemy_move_interval": 0.8,
+    "time_limit": null,
+    "loop_density": 0.2
+  },
+  {
+    "level": 2,
+    "map": 1,
+    "stage": 2,
+    "map_name": "Mosswood Ruins",
+    "wall_tint": [
+      184,
+      230,
+      180
+    ],
+    "size": 11,
+    "enemies": 2,
+    "treasures": 3,
+    "keys": 0,
+    "detection_radius": 3,
+    "enemy_move_interval": 0.788,
+    "time_limit": null,
+    "loop_density": 0.208
+  },
+  {
+    "level": 3,
+    "map": 1,
+    "stage": 3,
+    "map_name": "Mosswood Ruins",
+    "wall_tint": [
+      184,
+      230,
+      180
+    ],
+    "size": 11,
+    "enemies": 2,
+    "treasures": 3,
+    "keys": 0,
+    "detection_radius": 3,
+    "enemy_move_interval": 0.776,
+    "time_limit": null,
+    "loop_density": 0.216
+  },
+  {
+    "level": 4,
+    "map": 1,
+    "stage": 4,
+    "map_name": "Mosswood Ruins",
+    "wall_tint": [
+      184,
+      230,
+      180
+    ],
+    "size": 11,
+    "enemies": 3,
+    "treasures": 3,
+    "keys": 0,
+    "detection_radius": 3,
+    "enemy_move_interval": 0.764,
+    "time_limit": null,
+    "loop_density": 0.224
+  },
+  {
+    "level": 5,
+    "map": 1,
+    "stage": 5,
+    "map_name": "Mosswood Ruins",
+    "wall_tint": [
+      184,
+      230,
+      180
+    ],
+    "size": 11,
+    "enemies": 3,
+    "treasures": 4,
+    "keys": 0,
+    "detection_radius": 3,
+    "enemy_move_interval": 0.752,
+    "time_limit": null,
+    "loop_density": 0.232
+  },
+  {
+    "level": 6,
+    "map": 1,
+    "stage": 6,
+    "map_name": "Mosswood Ruins",
+    "wall_tint": [
+      184,
+      230,
+      180
+    ],
+    "size": 11,
+    "enemies": 3,
+    "treasures": 4,
+    "keys": 0,
+    "detection_radius": 3,
+    "enemy_move_interval": 0.74,
+    "time_limit": null,
+    "loop_density": 0.24
+  },
+  {
+    "level": 7,
+    "map": 1,
+    "stage": 7,
+    "map_name": "Mosswood Ruins",
+    "wall_tint": [
+      184,
+      230,
+      180
+    ],
+    "size": 11,
+    "enemies": 4,
+    "treasures": 4,
+    "keys": 0,
+    "detection_radius": 4,
+    "enemy_move_interval": 0.728,
+    "time_limit": null,
+    "loop_density": 0.248
+  },
+  {
+    "level": 8,
+    "map": 1,
+    "stage": 8,
+    "map_name": "Mosswood Ruins",
+    "wall_tint": [
+      184,
+      230,
+      180
+    ],
+    "size": 11,
+    "enemies": 4,
+    "treasures": 4,
+    "keys": 0,
+    "detection_radius": 4,
+    "enemy_move_interval": 0.716,
+    "time_limit": null,
+    "loop_density": 0.256
+  },
+  {
+    "level": 9,
+    "map": 1,
+    "stage": 9,
+    "map_name": "Mosswood Ruins",
+    "wall_tint": [
+      184,
+      230,
+      180
+    ],
+    "size": 11,
+    "enemies": 4,
+    "treasures": 5,
+    "keys": 0,
+    "detection_radius": 4,
+    "enemy_move_interval": 0.704,
+    "time_limit": null,
+    "loop_density": 0.264
+  },
+  {
+    "level": 10,
+    "map": 1,
+    "stage": 10,
+    "map_name": "Mosswood Ruins",
+    "wall_tint": [
+      184,
+      230,
+      180
+    ],
+    "size": 11,
+    "enemies": 5,
+    "treasures": 5,
+    "keys": 0,
+    "detection_radius": 4,
+    "enemy_move_interval": 0.692,
+    "time_limit": null,
+    "loop_density": 0.272
+  },
+  {
+    "level": 11,
+    "map": 2,
+    "stage": 1,
+    "map_name": "Sunken Crypt",
+    "wall_tint": [
+      167,
+      215,
+      255
+    ],
+    "size": 15,
+    "enemies": 5,
+    "treasures": 4,
+    "keys": 1,
+    "detection_radius": 4,
+    "enemy_move_interval": 0.68,
+    "time_limit": null,
+    "loop_density": 0.23
+  },
+  {
+    "level": 12,
+    "map": 2,
+    "stage": 2,
+    "map_name": "Sunken Crypt",
+    "wall_tint": [
+      167,
+      215,
+      255
+    ],
+    "size": 15,
+    "enemies": 5,
+    "treasures": 4,
+    "keys": 1,
+    "detection_radius": 4,
+    "enemy_move_interval": 0.668,
+    "time_limit": null,
+    "loop_density": 0.238
+  },
+  {
+    "level": 13,
+    "map": 2,
+    "stage": 3,
+    "map_name": "Sunken Crypt",
+    "wall_tint": [
+      167,
+      215,
+      255
+    ],
+    "size": 15,
+    "enemies": 5,
+    "treasures": 4,
+    "keys": 1,
+    "detection_radius": 4,
+    "enemy_move_interval": 0.656,
+    "time_limit": null,
+    "loop_density": 0.246
+  },
+  {
+    "level": 14,
+    "map": 2,
+    "stage": 4,
+    "map_name": "Sunken Crypt",
+    "wall_tint": [
+      167,
+      215,
+      255
+    ],
+    "size": 15,
+    "enemies": 6,
+    "treasures": 4,
+    "keys": 1,
+    "detection_radius": 4,
+    "enemy_move_interval": 0.644,
+    "time_limit": null,
+    "loop_density": 0.254
+  },
+  {
+    "level": 15,
+    "map": 2,
+    "stage": 5,
+    "map_name": "Sunken Crypt",
+    "wall_tint": [
+      167,
+      215,
+      255
+    ],
+    "size": 15,
+    "enemies": 6,
+    "treasures": 5,
+    "keys": 1,
+    "detection_radius": 4,
+    "enemy_move_interval": 0.632,
+    "time_limit": null,
+    "loop_density": 0.262
+  },
+  {
+    "level": 16,
+    "map": 2,
+    "stage": 6,
+    "map_name": "Sunken Crypt",
+    "wall_tint": [
+      167,
+      215,
+      255
+    ],
+    "size": 15,
+    "enemies": 6,
+    "treasures": 5,
+    "keys": 1,
+    "detection_radius": 4,
+    "enemy_move_interval": 0.62,
+    "time_limit": null,
+    "loop_density": 0.27
+  },
+  {
+    "level": 17,
+    "map": 2,
+    "stage": 7,
+    "map_name": "Sunken Crypt",
+    "wall_tint": [
+      167,
+      215,
+      255
+    ],
+    "size": 15,
+    "enemies": 7,
+    "treasures": 5,
+    "keys": 1,
+    "detection_radius": 5,
+    "enemy_move_interval": 0.608,
+    "time_limit": null,
+    "loop_density": 0.278
+  },
+  {
+    "level": 18,
+    "map": 2,
+    "stage": 8,
+    "map_name": "Sunken Crypt",
+    "wall_tint": [
+      167,
+      215,
+      255
+    ],
+    "size": 15,
+    "enemies": 7,
+    "treasures": 5,
+    "keys": 1,
+    "detection_radius": 5,
+    "enemy_move_interval": 0.596,
+    "time_limit": null,
+    "loop_density": 0.286
+  },
+  {
+    "level": 19,
+    "map": 2,
+    "stage": 9,
+    "map_name": "Sunken Crypt",
+    "wall_tint": [
+      167,
+      215,
+      255
+    ],
+    "size": 15,
+    "enemies": 7,
+    "treasures": 6,
+    "keys": 1,
+    "detection_radius": 5,
+    "enemy_move_interval": 0.584,
+    "time_limit": null,
+    "loop_density": 0.294
+  },
+  {
+    "level": 20,
+    "map": 2,
+    "stage": 10,
+    "map_name": "Sunken Crypt",
+    "wall_tint": [
+      167,
+      215,
+      255
+    ],
+    "size": 15,
+    "enemies": 8,
+    "treasures": 6,
+    "keys": 1,
+    "detection_radius": 5,
+    "enemy_move_interval": 0.572,
+    "time_limit": null,
+    "loop_density": 0.302
+  },
+  {
+    "level": 21,
+    "map": 3,
+    "stage": 1,
+    "map_name": "Ember Catacombs",
+    "wall_tint": [
+      255,
+      178,
+      146
+    ],
+    "size": 19,
+    "enemies": 8,
+    "treasures": 5,
+    "keys": 1,
+    "detection_radius": 5,
+    "enemy_move_interval": 0.58,
+    "time_limit": null,
+    "loop_density": 0.26
+  },
+  {
+    "level": 22,
+    "map": 3,
+    "stage": 2,
+    "map_name": "Ember Catacombs",
+    "wall_tint": [
+      255,
+      178,
+      146
+    ],
+    "size": 19,
+    "enemies": 8,
+    "treasures": 5,
+    "keys": 1,
+    "detection_radius": 5,
+    "enemy_move_interval": 0.568,
+    "time_limit": null,
+    "loop_density": 0.268
+  },
+  {
+    "level": 23,
+    "map": 3,
+    "stage": 3,
+    "map_name": "Ember Catacombs",
+    "wall_tint": [
+      255,
+      178,
+      146
+    ],
+    "size": 19,
+    "enemies": 8,
+    "treasures": 5,
+    "keys": 1,
+    "detection_radius": 5,
+    "enemy_move_interval": 0.556,
+    "time_limit": null,
+    "loop_density": 0.276
+  },
+  {
+    "level": 24,
+    "map": 3,
+    "stage": 4,
+    "map_name": "Ember Catacombs",
+    "wall_tint": [
+      255,
+      178,
+      146
+    ],
+    "size": 19,
+    "enemies": 9,
+    "treasures": 5,
+    "keys": 1,
+    "detection_radius": 5,
+    "enemy_move_interval": 0.544,
+    "time_limit": null,
+    "loop_density": 0.284
+  },
+  {
+    "level": 25,
+    "map": 3,
+    "stage": 5,
+    "map_name": "Ember Catacombs",
+    "wall_tint": [
+      255,
+      178,
+      146
+    ],
+    "size": 19,
+    "enemies": 9,
+    "treasures": 6,
+    "keys": 1,
+    "detection_radius": 5,
+    "enemy_move_interval": 0.532,
+    "time_limit": null,
+    "loop_density": 0.292
+  },
+  {
+    "level": 26,
+    "map": 3,
+    "stage": 6,
+    "map_name": "Ember Catacombs",
+    "wall_tint": [
+      255,
+      178,
+      146
+    ],
+    "size": 19,
+    "enemies": 9,
+    "treasures": 6,
+    "keys": 1,
+    "detection_radius": 5,
+    "enemy_move_interval": 0.52,
+    "time_limit": null,
+    "loop_density": 0.3
+  },
+  {
+    "level": 27,
+    "map": 3,
+    "stage": 7,
+    "map_name": "Ember Catacombs",
+    "wall_tint": [
+      255,
+      178,
+      146
+    ],
+    "size": 19,
+    "enemies": 10,
+    "treasures": 6,
+    "keys": 1,
+    "detection_radius": 6,
+    "enemy_move_interval": 0.508,
+    "time_limit": null,
+    "loop_density": 0.308
+  },
+  {
+    "level": 28,
+    "map": 3,
+    "stage": 8,
+    "map_name": "Ember Catacombs",
+    "wall_tint": [
+      255,
+      178,
+      146
+    ],
+    "size": 19,
+    "enemies": 10,
+    "treasures": 6,
+    "keys": 1,
+    "detection_radius": 6,
+    "enemy_move_interval": 0.496,
+    "time_limit": null,
+    "loop_density": 0.316
+  },
+  {
+    "level": 29,
+    "map": 3,
+    "stage": 9,
+    "map_name": "Ember Catacombs",
+    "wall_tint": [
+      255,
+      178,
+      146
+    ],
+    "size": 19,
+    "enemies": 10,
+    "treasures": 7,
+    "keys": 1,
+    "detection_radius": 6,
+    "enemy_move_interval": 0.484,
+    "time_limit": null,
+    "loop_density": 0.324
+  },
+  {
+    "level": 30,
+    "map": 3,
+    "stage": 10,
+    "map_name": "Ember Catacombs",
+    "wall_tint": [
+      255,
+      178,
+      146
+    ],
+    "size": 19,
+    "enemies": 11,
+    "treasures": 7,
+    "keys": 1,
+    "detection_radius": 6,
+    "enemy_move_interval": 0.472,
+    "time_limit": null,
+    "loop_density": 0.332
+  },
+  {
+    "level": 31,
+    "map": 4,
+    "stage": 1,
+    "map_name": "Violet Abyss",
+    "wall_tint": [
+      219,
+      176,
+      255
+    ],
+    "size": 25,
+    "enemies": 11,
+    "treasures": 6,
+    "keys": 2,
+    "detection_radius": 6,
+    "enemy_move_interval": 0.5,
+    "time_limit": null,
+    "loop_density": 0.29
+  },
+  {
+    "level": 32,
+    "map": 4,
+    "stage": 2,
+    "map_name": "Violet Abyss",
+    "wall_tint": [
+      219,
+      176,
+      255
+    ],
+    "size": 25,
+    "enemies": 11,
+    "treasures": 6,
+    "keys": 2,
+    "detection_radius": 6,
+    "enemy_move_interval": 0.488,
+    "time_limit": null,
+    "loop_density": 0.298
+  },
+  {
+    "level": 33,
+    "map": 4,
+    "stage": 3,
+    "map_name": "Violet Abyss",
+    "wall_tint": [
+      219,
+      176,
+      255
+    ],
+    "size": 25,
+    "enemies": 11,
+    "treasures": 6,
+    "keys": 2,
+    "detection_radius": 6,
+    "enemy_move_interval": 0.476,
+    "time_limit": null,
+    "loop_density": 0.306
+  },
+  {
+    "level": 34,
+    "map": 4,
+    "stage": 4,
+    "map_name": "Violet Abyss",
+    "wall_tint": [
+      219,
+      176,
+      255
+    ],
+    "size": 25,
+    "enemies": 12,
+    "treasures": 6,
+    "keys": 2,
+    "detection_radius": 6,
+    "enemy_move_interval": 0.464,
+    "time_limit": null,
+    "loop_density": 0.314
+  },
+  {
+    "level": 35,
+    "map": 4,
+    "stage": 5,
+    "map_name": "Violet Abyss",
+    "wall_tint": [
+      219,
+      176,
+      255
+    ],
+    "size": 25,
+    "enemies": 12,
+    "treasures": 7,
+    "keys": 2,
+    "detection_radius": 6,
+    "enemy_move_interval": 0.452,
+    "time_limit": null,
+    "loop_density": 0.322
+  },
+  {
+    "level": 36,
+    "map": 4,
+    "stage": 6,
+    "map_name": "Violet Abyss",
+    "wall_tint": [
+      219,
+      176,
+      255
+    ],
+    "size": 25,
+    "enemies": 12,
+    "treasures": 7,
+    "keys": 2,
+    "detection_radius": 6,
+    "enemy_move_interval": 0.44,
+    "time_limit": null,
+    "loop_density": 0.33
+  },
+  {
+    "level": 37,
+    "map": 4,
+    "stage": 7,
+    "map_name": "Violet Abyss",
+    "wall_tint": [
+      219,
+      176,
+      255
+    ],
+    "size": 25,
+    "enemies": 13,
+    "treasures": 7,
+    "keys": 2,
+    "detection_radius": 7,
+    "enemy_move_interval": 0.428,
+    "time_limit": null,
+    "loop_density": 0.338
+  },
+  {
+    "level": 38,
+    "map": 4,
+    "stage": 8,
+    "map_name": "Violet Abyss",
+    "wall_tint": [
+      219,
+      176,
+      255
+    ],
+    "size": 25,
+    "enemies": 13,
+    "treasures": 7,
+    "keys": 2,
+    "detection_radius": 7,
+    "enemy_move_interval": 0.416,
+    "time_limit": null,
+    "loop_density": 0.346
+  },
+  {
+    "level": 39,
+    "map": 4,
+    "stage": 9,
+    "map_name": "Violet Abyss",
+    "wall_tint": [
+      219,
+      176,
+      255
+    ],
+    "size": 25,
+    "enemies": 13,
+    "treasures": 8,
+    "keys": 2,
+    "detection_radius": 7,
+    "enemy_move_interval": 0.404,
+    "time_limit": null,
+    "loop_density": 0.354
+  },
+  {
+    "level": 40,
+    "map": 4,
+    "stage": 10,
+    "map_name": "Violet Abyss",
+    "wall_tint": [
+      219,
+      176,
+      255
+    ],
+    "size": 25,
+    "enemies": 14,
+    "treasures": 8,
+    "keys": 2,
+    "detection_radius": 7,
+    "enemy_move_interval": 0.392,
+    "time_limit": null,
+    "loop_density": 0.362
+  },
+  {
+    "level": 41,
+    "map": 5,
+    "stage": 1,
+    "map_name": "Frost Citadel",
+    "wall_tint": [
+      184,
+      243,
+      255
+    ],
+    "size": 31,
+    "enemies": 14,
+    "treasures": 8,
+    "keys": 2,
+    "detection_radius": 7,
+    "enemy_move_interval": 0.44,
+    "time_limit": 240,
+    "loop_density": 0.32
+  },
+  {
+    "level": 42,
+    "map": 5,
+    "stage": 2,
+    "map_name": "Frost Citadel",
+    "wall_tint": [
+      184,
+      243,
+      255
+    ],
+    "size": 31,
+    "enemies": 14,
+    "treasures": 8,
+    "keys": 2,
+    "detection_radius": 7,
+    "enemy_move_interval": 0.428,
+    "time_limit": 234,
+    "loop_density": 0.328
+  },
+  {
+    "level": 43,
+    "map": 5,
+    "stage": 3,
+    "map_name": "Frost Citadel",
+    "wall_tint": [
+      184,
+      243,
+      255
+    ],
+    "size": 31,
+    "enemies": 14,
+    "treasures": 8,
+    "keys": 2,
+    "detection_radius": 7,
+    "enemy_move_interval": 0.416,
+    "time_limit": 228,
+    "loop_density": 0.336
+  },
+  {
+    "level": 44,
+    "map": 5,
+    "stage": 4,
+    "map_name": "Frost Citadel",
+    "wall_tint": [
+      184,
+      243,
+      255
+    ],
+    "size": 31,
+    "enemies": 15,
+    "treasures": 8,
+    "keys": 2,
+    "detection_radius": 7,
+    "enemy_move_interval": 0.404,
+    "time_limit": 222,
+    "loop_density": 0.344
+  },
+  {
+    "level": 45,
+    "map": 5,
+    "stage": 5,
+    "map_name": "Frost Citadel",
+    "wall_tint": [
+      184,
+      243,
+      255
+    ],
+    "size": 31,
+    "enemies": 15,
+    "treasures": 9,
+    "keys": 2,
+    "detection_radius": 7,
+    "enemy_move_interval": 0.392,
+    "time_limit": 216,
+    "loop_density": 0.352
+  },
+  {
+    "level": 46,
+    "map": 5,
+    "stage": 6,
+    "map_name": "Frost Citadel",
+    "wall_tint": [
+      184,
+      243,
+      255
+    ],
+    "size": 31,
+    "enemies": 15,
+    "treasures": 9,
+    "keys": 2,
+    "detection_radius": 7,
+    "enemy_move_interval": 0.38,
+    "time_limit": 210,
+    "loop_density": 0.36
+  },
+  {
+    "level": 47,
+    "map": 5,
+    "stage": 7,
+    "map_name": "Frost Citadel",
+    "wall_tint": [
+      184,
+      243,
+      255
+    ],
+    "size": 31,
+    "enemies": 16,
+    "treasures": 9,
+    "keys": 2,
+    "detection_radius": 8,
+    "enemy_move_interval": 0.368,
+    "time_limit": 204,
+    "loop_density": 0.368
+  },
+  {
+    "level": 48,
+    "map": 5,
+    "stage": 8,
+    "map_name": "Frost Citadel",
+    "wall_tint": [
+      184,
+      243,
+      255
+    ],
+    "size": 31,
+    "enemies": 16,
+    "treasures": 9,
+    "keys": 2,
+    "detection_radius": 8,
+    "enemy_move_interval": 0.356,
+    "time_limit": 198,
+    "loop_density": 0.376
+  },
+  {
+    "level": 49,
+    "map": 5,
+    "stage": 9,
+    "map_name": "Frost Citadel",
+    "wall_tint": [
+      184,
+      243,
+      255
+    ],
+    "size": 31,
+    "enemies": 16,
+    "treasures": 10,
+    "keys": 2,
+    "detection_radius": 8,
+    "enemy_move_interval": 0.344,
+    "time_limit": 192,
+    "loop_density": 0.384
+  },
+  {
+    "level": 50,
+    "map": 5,
+    "stage": 10,
+    "map_name": "Frost Citadel",
+    "wall_tint": [
+      184,
+      243,
+      255
+    ],
+    "size": 31,
+    "enemies": 17,
+    "treasures": 10,
+    "keys": 2,
+    "detection_radius": 8,
+    "enemy_move_interval": 0.332,
+    "time_limit": 186,
+    "loop_density": 0.392
+  }
+]

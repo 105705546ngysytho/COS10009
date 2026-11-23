@@ -1,0 +1,30 @@
+{
+  "started_utc": "2026-11-21T16:15:49.245223+00:00",
+  "ended_utc": "2026-11-21T16:16:19.794961+00:00",
+  "python": "3.13.5 (main, Jun 11 2025, 15:36:57) [Clang 17.0.0 (clang-1700.0.13.3)]",
+  "os": "macOS-15.7.4-x86_64-i386-64bit-Mach-O",
+  "cpu": "Intel(R) Core(TM) i5-1038NG7 CPU @ 2.00GHz",
+  "architecture": "x86_64",
+  "clock": {
+    "implementation": "mach_absolute_time()",
+    "monotonic": true,
+    "adjustable": false,
+    "resolution": 1e-09
+  },
+  "cases": 900,
+  "grids": 450,
+  "rounds": 7,
+  "batch_calls": 10,
+  "timed_searches": 126000,
+  "warmup_calls": 5400,
+  "fixture_checks": 8,
+  "validated_paths": 1800,
+  "profile_path_matches": 1800,
+  "source_sha256": {
+    "benchmark.py": "168290e176bbb60dc85bef5510b74e7b78d5447862ea79ec472851f4f55e7da4",
+    "PROTOCOL.md": "8233fb7c883f09e2f3ab16ac3193cc9fc668f67725bfe684eeae5b61a14709e8",
+    "snapshot/maze.py": "5269c28b232ae89928f19e326ef8e969a41739c3f7b2a8356c930946ac6511a5",
+    "snapshot/pathfinding.py": "d2d6d0b6d4abb579d1105c3d130820e826946f38b87e6425cadab1b2f2a6dd28"
+  },
+  "assistance": "Experiment prepared and executed by Codex at the user request. No claim of independent student execution."
+}

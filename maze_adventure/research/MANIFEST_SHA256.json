@@ -1,0 +1,21 @@
+{
+  "COS10009_HD_Band2_Research_SY_THO_NGUYEN.docx": "bb409f4d3a007c9db7ae307b450b6d5b79b899f2c6aaf991c25ce31dac25e90e",
+  "PROTOCOL.md": "8233fb7c883f09e2f3ab16ac3193cc9fc668f67725bfe684eeae5b61a14709e8",
+  "README.md": "9968e21899707a45e1f979d21381459b355eab9f0a02fbd2d6a4e12aae8af07e",
+  "WALKTHROUGH.md": "fb11b386c7b8ee1cd6848589712c45570c7fccfc11d7864dd04bbfec5922b24b",
+  "analyze.py": "92f08e4f74e9c621a44dcd8a7279eac99b617266007dfa2ecdf9f0f5e423b5de",
+  "benchmark.py": "168290e176bbb60dc85bef5510b74e7b78d5447862ea79ec472851f4f55e7da4",
+  "build_report.py": "3a5cea6cda9ceef17f9e11438e159e1aebfb6640c191de2b2fefb52b868914a3",
+  "data/cases.json": "da3fa13a320eb1368b2428f7ac111960a1ab961dfa08a922b177bea0a3d71426",
+  "data/grids.json": "a867f897faa59adbecf0b76e42e15b7eed36e9af6d117e487a9eaa41fbad682b",
+  "data/metadata.json": "d5bd1a1a75036997ea619b7a13de6689cd52932fc6f2f8c1ffae2e43ab99db30",
+  "data/metrics.csv": "05b863dca894a95c7e4438840c5288e846a03384d06cb5de7edc7919797f7cf7",
+  "data/timings.csv": "e93df5cba87d45c7597a5704904847e462e1f3eb6806d7269f372ab7ab51ff56",
+  "figures/expansions.png": "5fade25755da4b405fbf3d8fd0d1bbf74d5621d9e5cce93055a5c3b0951a4f4a",
+  "figures/timing.png": "d46b439ed49b699f60b86c47edf12cb0b8ab483c30df63985372ad2b76112570",
+  "paired_results.csv": "161c409eaac5e2877c5bbabc769dbdd1982e04768c7e5b0c3b4e61de20d9c405",
+  "requirements-analysis.txt": "adc7fa5a4dbaa7335c32c1e7d10cffae5c96f67ba2f5f22c8453c1bc11cf8e0a",
+  "snapshot/maze.py": "5269c28b232ae89928f19e326ef8e969a41739c3f7b2a8356c930946ac6511a5",
+  "snapshot/pathfinding.py": "d2d6d0b6d4abb579d1105c3d130820e826946f38b87e6425cadab1b2f2a6dd28",
+  "summary.json": "6bd5f264e3682fc8ac5c7d591abcef958f600cfb91e34ed5ecfe1684202f52e5"
+}
