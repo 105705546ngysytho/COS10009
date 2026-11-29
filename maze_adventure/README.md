@@ -122,7 +122,6 @@ Character artwork, map/background visuals and audio were created with **AI gener
 - **Map/background image:** `assets/images/menu_background.png` was generated using AI ImageGen. Playable maze layouts and dungeon tiles are generated and drawn at runtime by AI-assisted Python/Pygame code, rather than loaded as fixed map images.
 - **Music and sound effects:** the WAV assets were generated using the AI-assisted `make_sounds.py` synthesizer. It creates tones, noise, rhythms and melodies programmatically using Python's standard library; the audio was not generated through an external text-to-audio model.
 
-The project also received AI assistance with implementation and documentation. Missing character or background images use procedural rendering fallbacks.
 
 To regenerate the bundled audio from this directory:
 
@@ -149,3 +148,37 @@ python -m unittest discover -s tests -v
 Some tests still contain expectations from an earlier five-stage configuration and need updating for the current 50-stage campaign. They should not be treated as proof that every current stage is validated. A startup check also does not replace manual gameplay and difficulty testing.
 
 Other limitations include a fixed-size window, small tiles on larger maps, no unfinished-game save/resume, and no multiplayer. Ghosts can overlap. High scores and unlocks are local JSON files, not an online leaderboard.
+
+## Screenshots of the five map types
+
+The [screenshots folder](screenshots/README.md) contains direct captures from the game renderer for the first stage of each map. All captures are 1000 × 700; larger maze grids use smaller tiles. These images illustrate the rendering limitations, while the folder README explains the code evidence for saving, single-player behaviour, ghost overlap and local records.
+
+### Map 1 — Mosswood Ruins
+
+Stage 1: 11 × 11 maze, 48 px tiles.
+
+![Map 1: Mosswood Ruins](screenshots/map-1-mosswood-ruins.png)
+
+### Map 2 — Sunken Crypt
+
+Stage 11: 15 × 15 maze, 35 px tiles.
+
+![Map 2: Sunken Crypt](screenshots/map-2-sunken-crypt.png)
+
+### Map 3 — Ember Catacombs
+
+Stage 21: 19 × 19 maze, 28 px tiles.
+
+![Map 3: Ember Catacombs](screenshots/map-3-ember-catacombs.png)
+
+### Map 4 — Violet Abyss
+
+Stage 31: 25 × 25 maze, 21 px tiles.
+
+![Map 4: Violet Abyss](screenshots/map-4-violet-abyss.png)
+
+### Map 5 — Frost Citadel
+
+Stage 41: 31 × 31 maze, 17 px tiles.
+
+![Map 5: Frost Citadel](screenshots/map-5-frost-citadel.png)
