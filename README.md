@@ -1,6 +1,6 @@
 # COS10009 — Introduction to Programming
 
-Coursework repository for **COS10009 — Introduction to Programming** at **Swinburne University of Technology**, by **SY THO NGUYEN**. It brings together introductory exercises, Credit/Distinction/High Distinction tasks, a Pygame adventure game, and an experimental comparison of BFS and A*.
+Coursework repository for **COS10009 — Introduction to Programming** at **Swinburne University of Technology**, by **SY THO NGUYEN**. It brings together introductory exercises, Credit/Distinction/High Distinction tasks, a Pygame adventure game.
 
 The repository contains independent programs rather than one application. Run the exercise you want to explore using the instructions below.
 
@@ -10,7 +10,6 @@ The repository contains independent programs rather than one application. Run th
 - [Requirements and setup](#requirements-and-setup)
 - [Maze Adventure — Treasure Hunt](#maze-adventure--treasure-hunt)
 - [Exercises and coursework tasks](#exercises-and-coursework-tasks)
-- [BFS and A* research](#bfs-and-a-research)
 - [Reports and design documents](#reports-and-design-documents)
 - [Verification and limitations](#verification-and-limitations)
 
@@ -56,9 +55,7 @@ COS10009/
 │   ├── assets/                  Images and sounds
 │   ├── data/                    Levels, scores and progress
 │   ├── tests/                   unittest suite
-│   ├── docs/                    Artwork, previews and verification notes
-│   ├── tools/                   Sprite utility
-│   └── research/                Benchmark, analysis, data and research report
+│   └── README.md                Game setup, controls and asset credits
 └── report_revision/
     └── build_report.py          Learning summary report generator
 ```
@@ -74,8 +71,6 @@ The directory names `Distintion` and `HighDistintion` preserve the spelling used
 | Ruby introduction | Ruby |
 | Ruby shape exercise | Ruby and the `gosu` gem |
 | C introduction | A C compiler such as GCC or Clang |
-| Research benchmark | Python standard library; Python 3.13.5 was used for the recorded measurements |
-| Research analysis | NumPy and Matplotlib from the analysis requirements file |
 | Word report generators | `python-docx`, plus the input files expected by each script |
 
 ### Python environment
@@ -104,7 +99,6 @@ If PowerShell blocks activation, use `.\.venv\Scripts\python.exe` in place of `p
 
 The main custom project is a procedural dungeon game with **five themed maps and ten stages per map**, for **50 stages** in total. Collect every required treasure and key, avoid ghosts, and reach the unlocked exit.
 
-![Maze Adventure preview](maze_adventure/docs/level-1-preview.png)
 
 ### Run
 
@@ -135,7 +129,7 @@ python maze_adventure/main.py
 
 Progress is stored in `maze_adventure/data/progress.json`, and scores in `maze_adventure/data/high_scores.json`. Completed stages are saved; an unfinished maze and its current attempt score cannot be resumed after quitting.
 
-See the [game README](maze_adventure/README.md) for scoring, map settings, architecture and algorithm details, and [artwork notes](maze_adventure/docs/ARTWORK.md) for visual assets. The preview above is an existing repository image, not evidence of a new verification run.
+See the [game README](maze_adventure/README.md) for scoring, map settings, architecture, algorithm details and AI-generated asset credits.
 
 ## Exercises and coursework tasks
 
@@ -214,42 +208,12 @@ gem install gosu
 
 Gosu may also require platform-specific native dependencies.
 
-## BFS and A* research
-
-The [research package](maze_adventure/research/README.md) compares BFS and A* using saved snapshots of the game's maze and search implementations. It includes **450 generated grids**, **900 paired queries**, raw timing data, analysis scripts, figures and a Word report.
-
-The benchmark uses only the Python standard library and does not require Pygame or a display. To collect a new dataset, start from the repository root:
-
-```bash
-cd maze_adventure/research
-python benchmark.py --output rerun_data
-```
-
-Use a new output directory for each run: the benchmark refuses to overwrite a directory containing metadata. To analyze the new dataset using the active environment:
-
-```bash
-python -m pip install -r requirements-analysis.txt
-python analyze.py --data rerun_data --output rerun_analysis
-```
-
-To analyze the supplied dataset without rerunning the benchmark:
-
-```bash
-python analyze.py --data data --output reproduced_analysis
-```
-
-Timing results depend on the machine, interpreter, maze layout and query type. This experiment measures the included implementations; it does not establish that one algorithm is universally faster or validate the game's campaign balance.
-
-Read the [protocol](maze_adventure/research/PROTOCOL.md) for the method and the [walkthrough](maze_adventure/research/WALKTHROUGH.md) for explanations of the results.
-
 ## Reports and design documents
 
 - `TaskCredit/` contains Word documents for custom program design, including the Study Task Planner design.
-- `maze_adventure/research/COS10009_HD_Band2_Research_SY_THO_NGUYEN.docx` contains the research report.
-- `maze_adventure/research/build_report.py` rebuilds that report from the saved research outputs and expects the original directory layout.
 - `report_revision/build_report.py` generates a revised learning summary. Its output path is hard-coded to the original author's Downloads directory; update that path before using it on another computer.
 
-The report generators require `python-docx`. Research authorship and assistance are documented in the [research README](maze_adventure/research/README.md#authorship-and-submission).
+The learning summary report generator requires `python-docx`.
 
 ## Verification and limitations
 
@@ -263,9 +227,7 @@ python main.py --smoke-test
 
 The smoke-test mode performs a short automated run. It does not replace interactive playtesting.
 
-The existing game documentation records that the 50-stage expansion was implemented without rerunning the game or test suite, and some tests retain assumptions from the earlier five-level version. Historical passing results should therefore not be treated as verification of the current campaign. See [verification notes](maze_adventure/docs/VERIFICATION.md) for the recorded checks and manual checklist.
-
-Some status text in the game README predates the separate research package and still describes research as absent. The research directory and its own README document the later experiment.
+Some game tests retain assumptions from the earlier five-stage configuration and need updating for the current 50-stage campaign. See the [game README](maze_adventure/README.md) for current limitations.
 
 Common setup issues:
 

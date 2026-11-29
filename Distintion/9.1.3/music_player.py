@@ -71,6 +71,29 @@ def album_rect(index):
                        65 + (index % 4 // 2) * 270, 220, 250)
 
 
+
+#  x: int
+#     y: int
+#     top: int
+#     left: int
+#     bottom: int
+#     right: int
+#     topleft: Tuple[int, int]
+#     bottomleft: Tuple[int, int]
+#     topright: Tuple[int, int]
+#     bottomright: Tuple[int, int]
+#     midtop: Tuple[int, int]
+#     midleft: Tuple[int, int]
+#     midbottom: Tuple[int, int]
+#     midright: Tuple[int, int]
+#     center: Tuple[int, int]
+#     centerx: int
+#     centery: int
+#     size: Tuple[int, int]
+#     width: int
+#     height: int
+#     w: int
+#     h: int
 def track_rect(index):
     return pygame.Rect(515, 132 + index * 31, 465, 29)
 
